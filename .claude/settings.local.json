@@ -4,7 +4,9 @@
       "Bash(git init *)",
       "Bash(git add *)",
       "Bash(git commit -m ' *)",
-      "Bash(rm -rf Project3DGS.xcodeproj/.git)"
+      "Bash(rm -rf Project3DGS.xcodeproj/.git)",
+      "Bash(git remote *)",
+      "Bash(git push *)"
     ]
   }
 }

@@ -12,6 +12,7 @@
 		5246EC0D64B8D0B8792DE281 /* CDCameraSettingsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 21E4A7057C8E3D017AD7CB2F /* CDCameraSettingsViewController.m */; };
 		53A774F6F9775B974461FBF4 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B3156C437CF7784338581DF3 /* AppDelegate.m */; };
 		5F474E334D5414EC53370E31 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BEE201CF49DA93616970EF4F /* Assets.xcassets */; };
+		6A8B2C3D4E5F6G7H89012345 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 5B1F2E3A4C8D9E0F12345678 /* Info.plist */; };
 		6358D8012D40ED96ED3BD8DC /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 766B51CCC96DA5BDF153F25D /* Vision.framework */; };
 		64A2332CC73877D17C0D3923 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA39566FC7457B2808D4EF2F /* AVFoundation.framework */; };
 		7DE3DF943323D4A7FCA68609 /* Vision.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 766B51CCC96DA5BDF153F25D /* Vision.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
@@ -41,6 +42,7 @@
 
 /* Begin PBXFileReference section */
 		0A32B511F4E176D2BEC361F6 /* CD3DGSVideoListViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CD3DGSVideoListViewController.m; sourceTree = "<group>"; };
+		5B1F2E3A4C8D9E0F12345678 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		21E4A7057C8E3D017AD7CB2F /* CDCameraSettingsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CDCameraSettingsViewController.m; sourceTree = "<group>"; };
 		448A45B92C41BDBB37666A7F /* CD3DGSCameraService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CD3DGSCameraService.h; sourceTree = "<group>"; };
 		49CA31019022C0330FF73B65 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreMotion.framework; sourceTree = "<group>"; };
@@ -117,6 +119,7 @@
 		963CD091771C5B9101D2B6F9 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
+				5B1F2E3A4C8D9E0F12345678 /* Info.plist */,
 				BEE201CF49DA93616970EF4F /* Assets.xcassets */,
 			);
 			path = Resources;
@@ -219,6 +222,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5F474E334D5414EC53370E31 /* Assets.xcassets in Resources */,
+				6A8B2C3D4E5F6G7H89012345 /* Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -252,6 +256,7 @@
 					"$(inherited)",
 					"\".\"",
 				);
+				INFOPLIST_FILE = Resources/Info.plist;
 				INFOPLIST_KEY_NSCameraUsageDescription = "Capture high quality video for 3D reconstruction";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record ambient sound";
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -340,6 +345,7 @@
 					"$(inherited)",
 					"\".\"",
 				);
+				INFOPLIST_FILE = Resources/Info.plist;
 				INFOPLIST_KEY_NSCameraUsageDescription = "Capture high quality video for 3D reconstruction";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record ambient sound";
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
