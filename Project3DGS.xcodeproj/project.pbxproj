@@ -1,0 +1,438 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01BABC0B2047501680325048 /* CD3DGSVideoListViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 0A32B511F4E176D2BEC361F6 /* CD3DGSVideoListViewController.m */; };
+		2FCEFE181AB598CC5B4FDBDC /* CD3DGSCaptureViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F51C944CDB7556BEB6C3B1F4 /* CD3DGSCaptureViewController.m */; };
+		5246EC0D64B8D0B8792DE281 /* CDCameraSettingsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 21E4A7057C8E3D017AD7CB2F /* CDCameraSettingsViewController.m */; };
+		53A774F6F9775B974461FBF4 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B3156C437CF7784338581DF3 /* AppDelegate.m */; };
+		5F474E334D5414EC53370E31 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BEE201CF49DA93616970EF4F /* Assets.xcassets */; };
+		6358D8012D40ED96ED3BD8DC /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 766B51CCC96DA5BDF153F25D /* Vision.framework */; };
+		64A2332CC73877D17C0D3923 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DA39566FC7457B2808D4EF2F /* AVFoundation.framework */; };
+		7DE3DF943323D4A7FCA68609 /* Vision.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 766B51CCC96DA5BDF153F25D /* Vision.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		865884FAFF262DDDAB8583BA /* AVFoundation.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = DA39566FC7457B2808D4EF2F /* AVFoundation.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		8C4D7500B56561341A052242 /* CD3DGSMetrics.m in Sources */ = {isa = PBXBuildFile; fileRef = C05E104E45A351DE721346DD /* CD3DGSMetrics.m */; };
+		C25EDF56CAFFE06B32BA9E46 /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49CA31019022C0330FF73B65 /* CoreMotion.framework */; };
+		D37D3F2F098D7DA4538ACF1E /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = DFB0E863FD772247B0FE1C29 /* main.m */; };
+		ECA159165C2EEAF53D8E97BF /* CD3DGSCameraService.m in Sources */ = {isa = PBXBuildFile; fileRef = A48C3332C95DA7A146928EE5 /* CD3DGSCameraService.m */; };
+		FEFD957DE6C45354E7B1E988 /* CoreMotion.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 49CA31019022C0330FF73B65 /* CoreMotion.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0F766E684C1FF337A8044253 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				865884FAFF262DDDAB8583BA /* AVFoundation.framework in Embed Frameworks */,
+				FEFD957DE6C45354E7B1E988 /* CoreMotion.framework in Embed Frameworks */,
+				7DE3DF943323D4A7FCA68609 /* Vision.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0A32B511F4E176D2BEC361F6 /* CD3DGSVideoListViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CD3DGSVideoListViewController.m; sourceTree = "<group>"; };
+		21E4A7057C8E3D017AD7CB2F /* CDCameraSettingsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CDCameraSettingsViewController.m; sourceTree = "<group>"; };
+		448A45B92C41BDBB37666A7F /* CD3DGSCameraService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CD3DGSCameraService.h; sourceTree = "<group>"; };
+		49CA31019022C0330FF73B65 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreMotion.framework; sourceTree = "<group>"; };
+		572EA3AC2F7DCCEFDEA661E4 /* CD3DGSVideoListViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CD3DGSVideoListViewController.h; sourceTree = "<group>"; };
+		766B51CCC96DA5BDF153F25D /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Vision.framework; sourceTree = "<group>"; };
+		86EE8E29A5436281C2AE76DD /* CD3DGSMetrics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CD3DGSMetrics.h; sourceTree = "<group>"; };
+		A48C3332C95DA7A146928EE5 /* CD3DGSCameraService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CD3DGSCameraService.m; sourceTree = "<group>"; };
+		B3156C437CF7784338581DF3 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		BEE201CF49DA93616970EF4F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C054D9530F7CAC6E2E86B917 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		C05E104E45A351DE721346DD /* CD3DGSMetrics.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CD3DGSMetrics.m; sourceTree = "<group>"; };
+		D7955D9E351DB2B90D287941 /* CDCameraSettingsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CDCameraSettingsViewController.h; sourceTree = "<group>"; };
+		D919A4CB3DCB1F6FA83AA069 /* Project3DGS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Project3DGS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA39566FC7457B2808D4EF2F /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AVFoundation.framework; sourceTree = "<group>"; };
+		DFB0E863FD772247B0FE1C29 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		E4B0FF07235143019BFD33F2 /* CD3DGSCaptureViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CD3DGSCaptureViewController.h; sourceTree = "<group>"; };
+		F51C944CDB7556BEB6C3B1F4 /* CD3DGSCaptureViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CD3DGSCaptureViewController.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3CCCD4BAEA0F2CBD14221600 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64A2332CC73877D17C0D3923 /* AVFoundation.framework in Frameworks */,
+				C25EDF56CAFFE06B32BA9E46 /* CoreMotion.framework in Frameworks */,
+				6358D8012D40ED96ED3BD8DC /* Vision.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1AB628D86424E82954E01D64 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				448A45B92C41BDBB37666A7F /* CD3DGSCameraService.h */,
+				A48C3332C95DA7A146928EE5 /* CD3DGSCameraService.m */,
+				86EE8E29A5436281C2AE76DD /* CD3DGSMetrics.h */,
+				C05E104E45A351DE721346DD /* CD3DGSMetrics.m */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		32CFD06C7502748FBE0F43E9 /* CameraSettings */ = {
+			isa = PBXGroup;
+			children = (
+				D7955D9E351DB2B90D287941 /* CDCameraSettingsViewController.h */,
+				21E4A7057C8E3D017AD7CB2F /* CDCameraSettingsViewController.m */,
+			);
+			path = CameraSettings;
+			sourceTree = "<group>";
+		};
+		67C50954FCADC9205CE4CC34 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DA39566FC7457B2808D4EF2F /* AVFoundation.framework */,
+				49CA31019022C0330FF73B65 /* CoreMotion.framework */,
+				766B51CCC96DA5BDF153F25D /* Vision.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8883F9118241FB96F748B9F5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C054D9530F7CAC6E2E86B917 /* AppDelegate.h */,
+				B3156C437CF7784338581DF3 /* AppDelegate.m */,
+				DFB0E863FD772247B0FE1C29 /* main.m */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		963CD091771C5B9101D2B6F9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BEE201CF49DA93616970EF4F /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A442827E1ED35031FBF72D41 = {
+			isa = PBXGroup;
+			children = (
+				8883F9118241FB96F748B9F5 /* App */,
+				963CD091771C5B9101D2B6F9 /* Resources */,
+				1AB628D86424E82954E01D64 /* Services */,
+				FF9DDC0248C9CAB83827E610 /* ViewControllers */,
+				67C50954FCADC9205CE4CC34 /* Frameworks */,
+				F83C084A50AD906C5FBDA5BD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DF39FF382E4762A22B7F3CC7 /* ThreeDGSCapture */ = {
+			isa = PBXGroup;
+			children = (
+				E4B0FF07235143019BFD33F2 /* CD3DGSCaptureViewController.h */,
+				F51C944CDB7556BEB6C3B1F4 /* CD3DGSCaptureViewController.m */,
+				572EA3AC2F7DCCEFDEA661E4 /* CD3DGSVideoListViewController.h */,
+				0A32B511F4E176D2BEC361F6 /* CD3DGSVideoListViewController.m */,
+			);
+			path = ThreeDGSCapture;
+			sourceTree = "<group>";
+		};
+		F83C084A50AD906C5FBDA5BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D919A4CB3DCB1F6FA83AA069 /* Project3DGS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FF9DDC0248C9CAB83827E610 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				32CFD06C7502748FBE0F43E9 /* CameraSettings */,
+				DF39FF382E4762A22B7F3CC7 /* ThreeDGSCapture */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6E5B022571FE8CC094F6E98B /* Project3DGS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C9FAC5D75A2A369C2E2CFFBD /* Build configuration list for PBXNativeTarget "Project3DGS" */;
+			buildPhases = (
+				B9587DA50B13FECD4BA1562B /* Sources */,
+				8C62B11DD93FCB84CECAE46C /* Resources */,
+				3CCCD4BAEA0F2CBD14221600 /* Frameworks */,
+				0F766E684C1FF337A8044253 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Project3DGS;
+			packageProductDependencies = (
+			);
+			productName = Project3DGS;
+			productReference = D919A4CB3DCB1F6FA83AA069 /* Project3DGS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		72589F92829EACD34FEBDAFD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 67C4895A147212D997FCD938 /* Build configuration list for PBXProject "Project3DGS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A442827E1ED35031FBF72D41;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F83C084A50AD906C5FBDA5BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6E5B022571FE8CC094F6E98B /* Project3DGS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8C62B11DD93FCB84CECAE46C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F474E334D5414EC53370E31 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B9587DA50B13FECD4BA1562B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				53A774F6F9775B974461FBF4 /* AppDelegate.m in Sources */,
+				ECA159165C2EEAF53D8E97BF /* CD3DGSCameraService.m in Sources */,
+				2FCEFE181AB598CC5B4FDBDC /* CD3DGSCaptureViewController.m in Sources */,
+				8C4D7500B56561341A052242 /* CD3DGSMetrics.m in Sources */,
+				01BABC0B2047501680325048 /* CD3DGSVideoListViewController.m in Sources */,
+				5246EC0D64B8D0B8792DE281 /* CDCameraSettingsViewController.m in Sources */,
+				D37D3F2F098D7DA4538ACF1E /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1E44196A4E9208EFF58016A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 2867UNTJFF;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_KEY_NSCameraUsageDescription = "Capture high quality video for 3D reconstruction";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record ambient sound";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.project3dgs;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C50B283D03CB39750F8A71A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C7A64AFEED2AA7967D37A3B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 2867UNTJFF;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_KEY_NSCameraUsageDescription = "Capture high quality video for 3D reconstruction";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record ambient sound";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.project3dgs;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FBF8BD02348683B3CFFF5BE8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		67C4895A147212D997FCD938 /* Build configuration list for PBXProject "Project3DGS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C50B283D03CB39750F8A71A4 /* Debug */,
+				FBF8BD02348683B3CFFF5BE8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C9FAC5D75A2A369C2E2CFFBD /* Build configuration list for PBXNativeTarget "Project3DGS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1E44196A4E9208EFF58016A9 /* Debug */,
+				C7A64AFEED2AA7967D37A3B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 72589F92829EACD34FEBDAFD /* Project object */;
+}

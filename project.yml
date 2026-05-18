@@ -1,0 +1,27 @@
+name: Project3DGS
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  Project3DGS:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Services
+      - ViewControllers
+      - Resources
+    dependencies:
+      - framework: AVFoundation.framework
+      - framework: CoreMotion.framework
+      - framework: Vision.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.project3dgs
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIStatusBarStyle: UIStatusBarStyleLightContent
+        INFOPLIST_KEY_NSCameraUsageDescription: "Capture high quality video for 3D reconstruction"
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Record ambient sound"
